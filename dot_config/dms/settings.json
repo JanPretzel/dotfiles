@@ -1,10 +1,22 @@
 {
-  "customThemeFile": "/home/jp/.config/dms/themes/astralJourney/theme.json",
+  "customThemeFile": "/home/jp/.config/dms/themes/detroit67/theme.json",
   "registryThemeVariants": {
     "astralJourney": {
       "dark": {
-        "flavor": "blackhole",
-        "accent": "aurora"
+        "flavor": "supernova",
+        "accent": "amber"
+      }
+    },
+    "amoledBlack": {
+      "dark": {
+        "flavor": "black",
+        "accent": "maroon"
+      }
+    },
+    "detroit67": {
+      "dark": {
+        "flavor": "67-dark",
+        "accent": "alpine-toned"
       }
     }
   },
@@ -289,6 +301,7 @@
       "showOnLastDisplay": true,
       "position": 1,
       "mode": "compact",
+      "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
@@ -356,8 +369,8 @@
   "audioShowStreamDevices": false,
   "dankLauncherV2Size": "compact",
   "dankLauncherV2BorderEnabled": false,
-  "currentThemeName": "purple",
-  "currentThemeCategory": "generic",
+  "currentThemeName": "custom",
+  "currentThemeCategory": "registry",
   "matugenScheme": "scheme-tonal-spot",
   "matugenSpec": "dms",
   "generateThemeAtStartup": true,
@@ -366,5 +379,15 @@
   "acMonitorTimeout": 0,
   "acPostLockMonitorTimeout": 60,
   "acSuspendTimeout": 1800,
-  "lockBeforeSuspend": true
+  "lockBeforeSuspend": true,
+  "hyprlandBlurVariant": "kawase",
+  "hyprlandBlurProportional": false,
+  "blurBorderEnabled": true,
+  "blurEnabled": false,
+  "blurBorderSeeded": true,
+  "focusRingEnabled": true,
+  "popupTransparency": 1,
+  "hyprlandGlowEnabled": false,
+  "hyprlandWobbleEnabled": false,
+  "hyprlandMotionBlurEnabled": false
 }

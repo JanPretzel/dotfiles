@@ -14,10 +14,10 @@ for i = 1, 10 do
   hl.bind("SUPER + SHIFT + " .. key, hl.dsp.window.move({ workspace = i, follow = false }))
 end
 
-hl.bind("SUPER + SHIFT + left", hl.dsp.window.move({ window_or_group = true, direction = "l" }))
-hl.bind("SUPER + SHIFT + right", hl.dsp.window.move({ window_or_group = true, direction = "r" }))
-hl.bind("SUPER + SHIFT + up", hl.dsp.window.move({ window_or_group = true, direction = "u" }))
-hl.bind("SUPER + SHIFT + down", hl.dsp.window.move({ window_or_group = true, direction = "d" }))
+hl.bind("SUPER + SHIFT + left", hl.dsp.window.move({ group_aware = true, direction = "l" }))
+hl.bind("SUPER + SHIFT + right", hl.dsp.window.move({ group_aware = true, direction = "r" }))
+hl.bind("SUPER + SHIFT + up", hl.dsp.window.move({ group_aware = true, direction = "u" }))
+hl.bind("SUPER + SHIFT + down", hl.dsp.window.move({ group_aware = true, direction = "d" }))
 
 hl.bind("SUPER + ALT + left", hl.dsp.window.resize({ x = -40, y = 0, relative = true }))
 hl.bind("SUPER + ALT + right", hl.dsp.window.resize({ x = 40, y = 0, relative = true }))
