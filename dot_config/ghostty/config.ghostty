@@ -13,3 +13,6 @@ scrollback-limit = 25000000
 
 # Fix general slowness on hyprland (https://github.com/ghostty-org/ghostty/discussions/3224)
 async-backend = epoll
+
+# niri: hide the GTK title bar (Hyprland never showed it)
+gtk-titlebar = false
